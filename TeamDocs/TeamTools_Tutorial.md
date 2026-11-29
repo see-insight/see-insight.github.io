@@ -8,6 +8,9 @@ This page lists the tools commonly used by members of the SEE-Insight Research T
     - [W3Schools Git Tutorial](https://www.w3schools.com/git/)
     - [Official Git Tutorial](https://git-scm.com/docs/gittutorial)
     - [Microsoft Intro to Git](https://learn.microsoft.com/en-us/training/modules/intro-to-git/)
+    - [Oh My Git](https://ohmygit.org/)
+    - [Learning Branching](https://learngitbranching.js.org/)
+    - [Dirk's Getting to Know Git Guide](<https://colbrydi.github.io/Research_guidelines/Getting-to-know-git.html)
 
 - **Python** — primary programming language for SEE-Insight tools. Here is a list of resources to learn python:
     - [W3Schools Python Tutorial](https://www.w3schools.com/python/)

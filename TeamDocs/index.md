@@ -10,18 +10,16 @@ Welcome to the SEE-Insight Lab Team Documentation!
 - [ ] Join the SEE-Insight GitHub team here: <https://github.com/see-insight>
 
 ## Team Resources
+- [SEE-Insight Team Chater](TeamChater)
 - [SEE-Insight Intro](https://see-insight.github.io)
 - [Team Project/Todo list](https://github.com/orgs/see-insight/projects/1)
-- [Author Guidelines](Author_Guidelines)
-- [Mentor/Mentee Contract](Mentor_Agreement)
-- [Rules for Repositries](Rules_for_Repos)
-- [Dirk's User Manual](User_Manual)
 - [Team Tools & Tutorials](TeamTools_Tutorial)
 
-### Git Tutorials
-  - <https://ohmygit.org/>
-  - <https://learngitbranching.js.org/>
-  - <https://msu-cmse-courses.github.io/cmse802-f20-student/0000-Getting-to-know-git.html>
+## Dirk's Research Guildlines
+- [Dirk's User Manual](https://colbrydi.github.io/Research_guidelines/User_Manual.html)
+- [Author Guidelines](https://colbrydi.github.io/Research_guidelines/Author_Guidelines.html)
+- [Mentor/Mentee Contract](https://colbrydi.github.io/Research_guidelines/Mentor_Agreement.html)
+- [Rules for Repositries](https://colbrydi.github.io/Research_guidelines/Rules_for_Repos.html)
 
 ## Need Help?
 Reach out to your mentor or team lead if you have any questions!
