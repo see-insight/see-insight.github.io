@@ -9,4 +9,3 @@ The SEE-Insight team thanks the following programs for their contributions to th
 * [XSEDE EMPOWER](https://doi.org/10.22369/issn.2153-4136/12/2/5)
 * [ICER Advanced Computational Research Experience (ACRES)](https://icer-acres.msu.edu/about/)
 
-!jupyter nbconvert --to markdown --no-input Acknowledgements.ipynb
