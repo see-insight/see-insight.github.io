@@ -16,6 +16,8 @@ Welcome to the SEE-Insight Lab Team Documentation!
 - [SEE-Insight Intro](https://see-insight.github.io)
 - [Team Project/Todo list](https://github.com/orgs/see-insight/projects/1)
 - [Team Tools & Tutorials](TeamTools_Tutorial)
+- [Code of Conduct](CodeOfConduct)
+- [VIP Lessons Learned](VIPLessonsLearned)
 
 ## Dirk's Research Guildlines
 - [Dirk's User Manual](https://colbrydi.github.io/Research_guidelines/User_Manual.html)
